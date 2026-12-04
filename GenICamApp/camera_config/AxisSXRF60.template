@@ -268,3 +268,78 @@ record( ai, "$(P)$(R)Gain_RBV" )
         field( DISA,  1 )
 }
 
+record( ao, "$(P)$(R)AxisLineDelay" )
+{
+	field( OMSL, "closed_loop" )
+	field( DOL,  "19.48872e-6" )
+	field( PREC, "3" )
+	field( EGU,  "sec" )
+	field( PINI, "YES" )
+	info( autosaveFields, "PREC" )
+}
+
+record( calcout, "$(P)$(R)AxisRollingShutterRamp" )
+{
+	field( INPA, "$(P)$(R)AxisScanSize_RBV CPP MS" )
+	field( INPB, "$(P)$(R)AxisLineDelay    CPP MS" )
+	field( CALC, "(A+1)*B" )
+	field( PREC, "3" )
+	field( EGU,  "sec" )
+	info( autosaveFields, "HHSV HIGH HIHI HSV LLSV LOLO LOW LSV PREC" )
+	info( archiveFields,  "HHSV HIGH HIHI HSV LLSV LOLO LOW LSV PREC VAL" )
+	field( FLNK,  "$(P)$(R)AxisMinExposure" )
+}
+
+record( ao, "$(P)$(R)AxisMinExposure" )
+{
+	field( OMSL, "closed_loop" )
+	field( DOL,  "$(P)$(R)AxisRollingShutterRamp NPP MS" )
+	field( PREC, "3" )
+	field( EGU,  "sec" )
+	field( FLNK, "$(P)$(R)AxisScanMode_RBV" )
+	info( autosaveFields, "HHSV HIGH HIHI HSV LLSV LOLO LOW LSV PREC" )
+	info( archiveFields,  "HHSV HIGH HIHI HSV LLSV LOLO LOW LSV PREC VAL" )
+}
+
+record( calcout, "$(P)$(R)AxisMaxRate" )
+{
+	field( INPA, "$(P)$(R)AxisScanSize_RBV    CPP MS" )
+	field( INPB, "$(P)$(R)AxisLineDelay       CPP MS" )
+	field( INPC, "$(P)$(R)AxisAcquireTime_RBV CPP MS" )
+	field( CALC, "1/(C+(A+10)*B)" )
+	field( PREC, "2" )
+	field( EGU,  "Hz" )
+	info( autosaveFields, "HHSV HIGH HIHI HSV LLSV LOLO LOW LSV PREC" )
+	info( archiveFields,  "HHSV HIGH HIHI HSV LLSV LOLO LOW LSV PREC VAL" )
+}
+
+record( calc, "$(P)$(R)AxisFullExpWindow" )
+{
+	field( INPA, "$(P)$(R)AcquireTime_RBV CPP MS" )
+	field( INPB, "$(P)$(R)AxisRollingShutterRamp CPP MS" )
+	field( CALC, "A-B" )
+	field( PREC, "3" )
+	field( EGU,  "sec" )
+	field( LOLO, "0" )
+	field( LOW,  "100e-6" )
+	field( LLSV, "MAJOR" )
+	field( LSV,  "MINOR" )
+	info( autosaveFields, "HHSV HIGH HIHI HSV LLSV LOLO LOW LSV EGU DESC PREC" )
+	info( archiveFields,  "HHSV HIGH HIHI HSV LLSV LOLO LOW LSV EGU DESC PREC VAL" )
+}
+
+record( calc, "$(P)$(R)AxisPrepTime" )
+{
+	field( INPA, "$(P)$(R)CamRepDur              CPP MS" )
+	field( INPB, "$(P)$(R)AxisRollingShutterRamp CPP MS" )
+	field( INPC, "$(P)$(R)AcquireTime_RBV        CPP MS" )
+	field( CALC, "A-B-C" )
+	field( PREC, "3" )
+	field( EGU,  "sec" )
+	field( LOLO, "158e-6" )
+	field( LOW,  "180e-6" )
+	field( LLSV, "MAJOR" )
+	field( LSV,  "MINOR" )
+	info( autosaveFields, "HHSV HIGH HIHI HSV LLSV LOLO LOW LSV EGU DESC PREC" )
+	info( archiveFields,  "HHSV HIGH HIHI HSV LLSV LOLO LOW LSV EGU DESC PREC VAL" )
+}
