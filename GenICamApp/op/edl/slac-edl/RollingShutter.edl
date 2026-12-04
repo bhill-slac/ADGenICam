@@ -345,7 +345,7 @@ x 176
 y 496
 w 160
 h 20
-controlPv "$(P)$(R)OrcaModel_RBV"
+controlPv "$(P)$(R)AxisModel_RBV"
 font "helvetica-medium-r-12.0"
 fgColor index 15
 fgAlarm
@@ -368,7 +368,7 @@ x 176
 y 524
 w 160
 h 20
-controlPv "$(P)$(R)OrcaInfo_RBV"
+controlPv "$(P)$(R)AxisInfo_RBV"
 font "helvetica-medium-r-12.0"
 fgColor index 15
 fgAlarm
@@ -391,7 +391,7 @@ x 176
 y 552
 w 160
 h 20
-controlPv "$(P)$(R)OrcaFirmware_RBV"
+controlPv "$(P)$(R)AxisFirmware_RBV"
 font "helvetica-medium-r-12.0"
 fgColor index 15
 fgAlarm
@@ -414,7 +414,7 @@ x 176
 y 580
 w 160
 h 20
-controlPv "$(P)$(R)OrcaSerialNumber_RBV"
+controlPv "$(P)$(R)AxisSerialNumber_RBV"
 font "helvetica-medium-r-12.0"
 fgColor index 15
 fgAlarm
@@ -437,7 +437,7 @@ x 176
 y 608
 w 160
 h 20
-controlPv "$(P)$(R)OrcaHeight_RBV"
+controlPv "$(P)$(R)AxisHeight_RBV"
 font "helvetica-medium-r-12.0"
 fgColor index 15
 fgAlarm
@@ -461,7 +461,7 @@ x 176
 y 636
 w 160
 h 20
-controlPv "$(P)$(R)OrcaWidth_RBV"
+controlPv "$(P)$(R)AxisWidth_RBV"
 font "helvetica-medium-r-12.0"
 fgColor index 15
 fgAlarm
@@ -485,7 +485,7 @@ x 176
 y 664
 w 160
 h 20
-controlPv "$(P)$(R)OrcaAcquireTime_RBV"
+controlPv "$(P)$(R)AxisAcquireTime_RBV"
 format "exponential"
 font "helvetica-medium-r-12.0"
 fgColor index 15
@@ -659,8 +659,8 @@ bgColor index 5
 inconsistentColor index 40
 topShadowColor index 2
 botShadowColor index 13
-controlPv "$(P)$(R)OrcaExtTrigMode"
-indicatorPv "$(P)$(R)OrcaExtTrigMode_RBV"
+controlPv "$(P)$(R)AxisExtTrigMode"
+indicatorPv "$(P)$(R)AxisExtTrigMode_RBV"
 font "helvetica-medium-r-14.0"
 endObjectProperties
 
@@ -693,7 +693,7 @@ x 596
 y 548
 w 88
 h 20
-controlPv "$(P)$(R)OrcaExtTrigMode_RBV"
+controlPv "$(P)$(R)AxisExtTrigMode_RBV"
 font "helvetica-medium-r-12.0"
 fontAlign "center"
 fgColor index 15
@@ -718,7 +718,7 @@ x 496
 y 604
 w 92
 h 20
-controlPv "$(P)$(R)OrcaScanTop"
+controlPv "$(P)$(R)AxisScanTop"
 format "decimal"
 font "helvetica-medium-r-12.0"
 fgColor index 25
@@ -765,7 +765,7 @@ x 596
 y 604
 w 88
 h 20
-controlPv "$(P)$(R)OrcaScanTop_RBV"
+controlPv "$(P)$(R)AxisScanTop_RBV"
 font "helvetica-medium-r-12.0"
 fontAlign "center"
 fgColor index 15
@@ -790,7 +790,7 @@ x 596
 y 636
 w 88
 h 20
-controlPv "$(P)$(R)OrcaScanBot_RBV"
+controlPv "$(P)$(R)AxisScanBot_RBV"
 font "helvetica-medium-r-12.0"
 fontAlign "center"
 fgColor index 15
@@ -815,7 +815,7 @@ x 496
 y 636
 w 92
 h 20
-controlPv "$(P)$(R)OrcaScanBot"
+controlPv "$(P)$(R)AxisScanBot"
 format "decimal"
 font "helvetica-medium-r-12.0"
 fgColor index 25
@@ -862,7 +862,7 @@ x 596
 y 664
 w 88
 h 20
-controlPv "$(P)$(R)OrcaScanSize_RBV"
+controlPv "$(P)$(R)AxisScanSize_RBV"
 font "helvetica-medium-r-12.0"
 fontAlign "center"
 fgColor index 15
@@ -887,7 +887,7 @@ x 496
 y 664
 w 92
 h 20
-controlPv "$(P)$(R)OrcaScanSize"
+controlPv "$(P)$(R)AxisScanSize"
 format "decimal"
 font "helvetica-medium-r-12.0"
 fgColor index 25
@@ -934,7 +934,7 @@ x 596
 y 524
 w 88
 h 20
-controlPv "$(P)$(R)OrcaExtTrigPolarity_RBV"
+controlPv "$(P)$(R)AxisExtTrigPolarity_RBV"
 font "helvetica-medium-r-12.0"
 fontAlign "center"
 fgColor index 15
@@ -964,8 +964,8 @@ bgColor index 5
 inconsistentColor index 40
 topShadowColor index 2
 botShadowColor index 13
-controlPv "$(P)$(R)OrcaExtTrigPolarity"
-indicatorPv "$(P)$(R)OrcaExtTrigPolarity_RBV"
+controlPv "$(P)$(R)AxisExtTrigPolarity"
+indicatorPv "$(P)$(R)AxisExtTrigPolarity_RBV"
 font "helvetica-medium-r-14.0"
 endObjectProperties
 
@@ -998,7 +998,7 @@ x 596
 y 576
 w 88
 h 20
-controlPv "$(P)$(R)OrcaExtTrigDelay_RBV"
+controlPv "$(P)$(R)AxisExtTrigDelay_RBV"
 font "helvetica-medium-r-12.0"
 fontAlign "center"
 fgColor index 15
@@ -1024,7 +1024,7 @@ x 496
 y 576
 w 92
 h 18
-controlPv "$(P)$(R)OrcaExtTrigDelay"
+controlPv "$(P)$(R)AxisExtTrigDelay"
 format "decimal"
 font "helvetica-medium-r-12.0"
 fgColor index 25
@@ -1071,7 +1071,7 @@ x 596
 y 720
 w 88
 h 20
-controlPv "$(P)$(R)OrcaScanMode_RBV"
+controlPv "$(P)$(R)AxisScanMode_RBV"
 font "helvetica-medium-r-12.0"
 fontAlign "center"
 fgColor index 15
@@ -1115,7 +1115,7 @@ x 176
 y 720
 w 160
 h 20
-controlPv "$(P)$(R)OrcaLineDelay"
+controlPv "$(P)$(R)AxisLineDelay"
 format "exponential"
 font "helvetica-medium-r-12.0"
 fgColor index 15
@@ -1159,7 +1159,7 @@ x 176
 y 692
 w 160
 h 20
-controlPv "$(P)$(R)OrcaMinExposure"
+controlPv "$(P)$(R)AxisMinExposure"
 format "exponential"
 font "helvetica-medium-r-12.0"
 fgColor index 15
@@ -1204,7 +1204,7 @@ x 596
 y 496
 w 88
 h 20
-controlPv "$(P)$(R)OrcaMaxRate"
+controlPv "$(P)$(R)AxisMaxRate"
 font "helvetica-medium-r-12.0"
 fontAlign "center"
 fgColor index 15
@@ -1721,7 +1721,7 @@ x 532
 y 92
 w 88
 h 20
-controlPv "$(P)$(R)OrcaFullExpWindow"
+controlPv "$(P)$(R)AxisFullExpWindow"
 format "exponential"
 font "helvetica-medium-r-12.0"
 fontAlign "center"
@@ -1748,7 +1748,7 @@ x 312
 y 92
 w 96
 h 20
-controlPv "$(P)$(R)OrcaPrepTime"
+controlPv "$(P)$(R)AxisPrepTime"
 format "exponential"
 font "helvetica-medium-r-12.0"
 fontAlign "center"
@@ -1843,7 +1843,7 @@ x 56
 y 180
 w 44
 h 20
-controlPv "$(P)$(R)OrcaScanSize_RBV"
+controlPv "$(P)$(R)AxisScanSize_RBV"
 font "helvetica-medium-r-12.0"
 fontAlign "center"
 fgColor index 15
@@ -1913,7 +1913,7 @@ x 60
 y 92
 w 104
 h 20
-controlPv "$(P)$(R)OrcaMinExposure"
+controlPv "$(P)$(R)AxisMinExposure"
 format "exponential"
 font "helvetica-medium-r-12.0"
 fgColor index 15
@@ -2228,7 +2228,7 @@ x 424
 y 92
 w 100
 h 20
-controlPv "$(P)$(R)OrcaMinExposure"
+controlPv "$(P)$(R)AxisMinExposure"
 format "exponential"
 font "helvetica-medium-r-12.0"
 fgColor index 15
@@ -2299,7 +2299,7 @@ x 628
 y 92
 w 96
 h 20
-controlPv "$(P)$(R)OrcaMinExposure"
+controlPv "$(P)$(R)AxisMinExposure"
 format "exponential"
 font "helvetica-medium-r-12.0"
 fgColor index 15
@@ -2749,7 +2749,7 @@ x 596
 y 692
 w 88
 h 20
-controlPv "$(P)$(R)OrcaScanSpeed_RBV"
+controlPv "$(P)$(R)AxisScanSpeed_RBV"
 font "helvetica-medium-r-12.0"
 fontAlign "center"
 fgColor index 15
@@ -2779,8 +2779,8 @@ bgColor index 5
 inconsistentColor index 40
 topShadowColor index 2
 botShadowColor index 13
-controlPv "$(P)$(R)OrcaScanSpeed"
-indicatorPv "$(P)$(R)OrcaScanSpeed_RBV"
+controlPv "$(P)$(R)AxisScanSpeed"
+indicatorPv "$(P)$(R)AxisScanSpeed_RBV"
 font "helvetica-medium-r-14.0"
 endObjectProperties
 
@@ -2818,7 +2818,7 @@ onColor index 6
 offColor index 3
 topShadowColor index 1
 botShadowColor index 11
-controlPv "$(P)$(R)OrcaModel_RBV.PROC"
+controlPv "$(P)$(R)AxisModel_RBV.PROC"
 pressValue "1"
 onLabel "Requesting Model..."
 offLabel "Camera Model"
@@ -2841,7 +2841,7 @@ onColor index 6
 offColor index 3
 topShadowColor index 1
 botShadowColor index 11
-controlPv "$(P)$(R)OrcaInfo_RBV.PROC"
+controlPv "$(P)$(R)AxisInfo_RBV.PROC"
 pressValue "1"
 onLabel "Requesting Info..."
 offLabel "Camera Info"
@@ -2864,7 +2864,7 @@ onColor index 6
 offColor index 3
 topShadowColor index 1
 botShadowColor index 11
-controlPv "$(P)$(R)OrcaFirmware_RBV.PROC"
+controlPv "$(P)$(R)AxisFirmware_RBV.PROC"
 pressValue "1"
 onLabel "Requesting F/W..."
 offLabel "Firmware"
@@ -2887,7 +2887,7 @@ onColor index 6
 offColor index 3
 topShadowColor index 1
 botShadowColor index 11
-controlPv "$(P)$(R)OrcaSerialNumber_RBV.PROC"
+controlPv "$(P)$(R)AxisSerialNumber_RBV.PROC"
 pressValue "1"
 onLabel "Requesting S/N..."
 offLabel "Serial Number"

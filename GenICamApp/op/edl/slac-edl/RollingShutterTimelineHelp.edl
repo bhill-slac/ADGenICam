@@ -56,8 +56,8 @@ fgColor index 14
 bgColor index 6
 useDisplayBg
 value {
-  "Cameras utilizing a rolling shutter, such as the Hamamatsu"
-  "Orca Flash 4.0, require particular care in configuring the"
+  "Cameras utilizing a rolling shutter, such as AXIS-SXR Soft X-ray cameras"
+  "require particular care in configuring the"
   "timing and exposure in order to capture pulses at 120Hz."
   ""
   "Rolling Shutter cameras keep noise low by eliminating on-chip"
