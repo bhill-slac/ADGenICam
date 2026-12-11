@@ -314,7 +314,7 @@ x 452
 y 4
 w 48
 h 20
-controlPv "$(P)$(R)CamEventCode"
+controlPv "$(TPR):CH$(TPR_CH)_SEQCODE"
 format "decimal"
 font "helvetica-medium-r-12.0"
 fgColor index 25
@@ -346,7 +346,7 @@ fontAlign "right"
 fgColor index 14
 bgColor index 3
 value {
-  "Cam Eventcode"
+  "TPR Tr Channel"
 }
 endObjectProperties
 

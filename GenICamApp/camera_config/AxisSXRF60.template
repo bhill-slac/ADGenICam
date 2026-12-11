@@ -268,10 +268,12 @@ record( ai, "$(P)$(R)Gain_RBV" )
         field( DISA,  1 )
 }
 
+# TODO: Need to calculate this based on camera mode
+# For Axis camera, doc lists 14.4us for some modes
 record( ao, "$(P)$(R)AxisLineDelay" )
 {
 	field( OMSL, "closed_loop" )
-	field( DOL,  "19.48872e-6" )
+	field( DOL,  "6.2e-6" )
 	field( PREC, "3" )
 	field( EGU,  "sec" )
 	field( PINI, "YES" )
@@ -280,7 +282,7 @@ record( ao, "$(P)$(R)AxisLineDelay" )
 
 record( calcout, "$(P)$(R)AxisRollingShutterRamp" )
 {
-	field( INPA, "$(P)$(R)AxisScanSize_RBV CPP MS" )
+	field( INPA, "$(P)$(R)SizeY_RBV CPP MS" )
 	field( INPB, "$(P)$(R)AxisLineDelay    CPP MS" )
 	field( CALC, "(A+1)*B" )
 	field( PREC, "3" )
@@ -296,16 +298,15 @@ record( ao, "$(P)$(R)AxisMinExposure" )
 	field( DOL,  "$(P)$(R)AxisRollingShutterRamp NPP MS" )
 	field( PREC, "3" )
 	field( EGU,  "sec" )
-	field( FLNK, "$(P)$(R)AxisScanMode_RBV" )
 	info( autosaveFields, "HHSV HIGH HIHI HSV LLSV LOLO LOW LSV PREC" )
 	info( archiveFields,  "HHSV HIGH HIHI HSV LLSV LOLO LOW LSV PREC VAL" )
 }
 
 record( calcout, "$(P)$(R)AxisMaxRate" )
 {
-	field( INPA, "$(P)$(R)AxisScanSize_RBV    CPP MS" )
-	field( INPB, "$(P)$(R)AxisLineDelay       CPP MS" )
-	field( INPC, "$(P)$(R)AxisAcquireTime_RBV CPP MS" )
+	field( INPA, "$(P)$(R)SizeY_RBV     CPP MS" )
+	field( INPB, "$(P)$(R)AxisLineDelay  CPP MS" )
+	field( INPC, "$(P)$(R)AcquireTime_RBV CPP MS" )
 	field( CALC, "1/(C+(A+10)*B)" )
 	field( PREC, "2" )
 	field( EGU,  "Hz" )
