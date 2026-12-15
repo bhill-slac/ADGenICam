@@ -273,7 +273,7 @@ record( ai, "$(P)$(R)Gain_RBV" )
 record( ao, "$(P)$(R)AxisLineDelay" )
 {
 	field( OMSL, "closed_loop" )
-	field( DOL,  "6.2e-6" )
+	field( DOL,  "6.1968e-6" )
 	field( PREC, "3" )
 	field( EGU,  "sec" )
 	field( PINI, "YES" )
